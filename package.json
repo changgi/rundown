@@ -1,0 +1,17 @@
+{
+  "name": "rundown",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "연수 시간 설계 — 세션 목록에서 진행표를 만들고 시간 초과·연속 강의·휴식·목표 커버를 점검한다 (정적 페이지, 전송 0)",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run --pool=forks",
+    "test:watch": "vitest",
+    "e2e": "python3 scripts/e2e_check.py",
+    "check": "python3 harness/check.py"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.9"
+  }
+}
