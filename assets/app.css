@@ -742,3 +742,4 @@ input[type="time"]:focus-visible { outline: 2px solid var(--navy-2); outline-off
 .script li::marker { color: var(--faint); }
 .finding--empty { display: block !important; border-left: 4px solid var(--ok) !important; background: var(--ok-soft) !important; color: var(--ok) !important; padding: 14px 16px; }
 .kpi b { word-break: keep-all; }
+.kpis { list-style: none; padding: 0; margin: 4px 0 22px; }
